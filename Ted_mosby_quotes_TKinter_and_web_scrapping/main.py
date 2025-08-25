@@ -18,9 +18,9 @@ canvas.create_image(150, 207, image=background_img)
 quote_text = canvas.create_text(150, 207, text="Ted Quote Goes HERE", width=250, font=("Arial", 10, "bold"), fill="black")
 canvas.grid(row=0, column=0)
 
-kanye_img = PhotoImage(file="ted.png",)
-kanye_button = Button(image=kanye_img, highlightthickness=0,command=ted_mosby_new_quote)
-kanye_button.grid(row=1, column=0)
+ted_img = PhotoImage(file="ted.png",)
+ted_button = Button(image=ted_img, highlightthickness=0,command=ted_mosby_new_quote)
+ted_button.grid(row=1, column=0)
 
 ted_mosby_new_quote()
 
